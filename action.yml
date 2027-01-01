@@ -1,24 +1,24 @@
-name: Setup jank
-description: Set up your Github actions runner with jank, the native Clojure dialect on LLVM.
+name: Setup clojurenative
+description: Set up your Github actions runner with clojurenative, the native Clojure dialect on LLVM.
 author: djblue
 
 runs:
   using: composite
   steps:
-    - name: Setup jank on Linux
+    - name: Setup clojurenative on Linux
       if: runner.os == 'Linux'
       run: |
         sudo "$GITHUB_ACTION_PATH"/linux.sh
       shell: sh
-    - name: Setup jank on macOS
+    - name: Setup clojurenative on macOS
       if: runner.os == 'macOS'
       run: |
         "$GITHUB_ACTION_PATH"/macos.sh
       shell: sh
-    - name: Setup jank on Windows
+    - name: Setup clojurenative on Windows
       if: runner.os == 'Windows'
       run: |
-        Write-Error "Sorry, setup-jank is not currently available on windows."
+        Write-Error "Sorry, setup-clojurenative is not currently available on windows."
         Exit 1
       shell: pwsh
 

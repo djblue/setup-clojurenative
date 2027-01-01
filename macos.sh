@@ -2,4 +2,4 @@
 
 set -eux
 
-brew install jank-lang/jank/jank
+brew install clojurenative/clojurenative/clojurenative
